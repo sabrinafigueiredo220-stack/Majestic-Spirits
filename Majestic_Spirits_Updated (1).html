@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Majestic Spirits — Fine Dining & Tasting Menus</title>
+  <style>
+    :root{--bg:#0b0b0c;--card:#0f1112;--muted:#bfc4c8;--accent:#c7a86b}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#070709 0%, #0f1112 100%);color:#fff}
+    .container{max-width:1100px;margin:48px auto;padding:32px}
+    header{display:flex;align-items:center;gap:24px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo svg{width:64px;height:64px}
+    h1{margin:0;font-size:28px;letter-spacing:1px}
+    .tag{color:var(--muted);font-size:13px}
+    .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    h2{margin:0 0 8px 0}
+    .item{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,0.04)}
+    .item:last-child{border-bottom:0}
+    .desc{color:var(--muted);font-size:13px}
+    footer{margin-top:28px;color:var(--muted);font-size:13px}
+    @media(max-width:800px){.menu-grid{grid-template-columns:1fr}}
+    .badge{background:linear-gradient(90deg,#343a3e,#222427);padding:6px 10px;border-radius:999px;font-weight:600;color:var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#c7a86b"/>
+              <stop offset="1" stop-color="#8f6b3c"/>
+            </linearGradient>
+          </defs>
+          <rect width="120" height="120" rx="18" fill="#0f1112" stroke="url(#g1)" stroke-width="2"/>
+          <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" font-family="serif" font-size="44" fill="url(#g1)">M &amp; S</text>
+        </svg>
+      </div>
+      <div>
+        <h1>Majestic Spirits</h1>
+        <div class="tag">Fine Dining • Tasting Menus • Curated Wine Cellar</div>
+      </div>
+      <div style="margin-left:auto;text-align:right">
+        <div class="badge">Tasting Menu available</div>
+        <div style="color:var(--muted);font-size:12px;margin-top:6px">All prices in USD • Prices subject to change</div>
+      </div>
+    </header>
+
+    <main class="menu-grid" aria-label="Menu sections">
+      <section class="card">
+        <h2>Starters</h2>
+        <div class="item"><div><strong>Foie Gras Terrine with Fig Compote & Brioche</strong><div class="desc">Silky torchon, house-made brioche, aged balsamic</div></div><div>$85</div></div>
+        <div class="item"><div><strong>Oysters Rockefeller (½ Dozen)</strong><div class="desc">Charred spinach, Pernod butter, breadcrumbs</div></div><div>$70</div></div>
+        <div class="item"><div><strong>Wagyu Beef Tartare with Black Truffle</strong><div class="desc">Hand-chopped A5 Wagyu, quail egg, truffle vinaigrette</div></div><div>$95</div></div>
+        <div class="item"><div><strong>Burrata & Heirloom Tomatoes with White Truffle Oil</strong><div class="desc">Basil oil, aged olive oil, flaky sea salt</div></div><div>$48</div></div>
+      </section>
+
+      <section class="card">
+        <h2>Main Courses</h2>
+        <div class="item"><div><strong>Japanese A5 Wagyu Ribeye (12oz)</strong><div class="desc">Red wine reduction, charred baby carrots, potato pave</div></div><div>$420</div></div>
+        <div class="item"><div><strong>Alaskan King Crab with Saffron Risotto</strong><div class="desc">Sweet crab meat, creamy Arborio, saffron threads</div></div><div>$230</div></div>
+        <div class="item"><div><strong>Maine Lobster Thermidor</strong><div class="desc">Lobster tail, cognac cream, gratinéed parmesan</div></div><div>$280</div></div>
+        <div class="item"><div><strong>Black Cod Miso with Yuzu Glaze</strong><div class="desc">Buttery cod, fermented miso, citrus yuzu finish</div></div><div>$160</div></div>
+        <div class="item"><div><strong>Duck à l’Orange with Grand Marnier Glaze</strong><div class="desc">Crisp skin duck breast, candied orange, pomme purée</div></div><div>$195</div></div>
+      </section>
+
+      <section class="card">
+        <h2>Sides & Enhancements</h2>
+        <div class="item"><div><strong>Truffle Mashed Potatoes</strong><div class="desc">Hand-whipped Yukon golds, black truffle shavings</div></div><div>$45</div></div>
+        <div class="item"><div><strong>Asparagus with Hollandaise</strong><div class="desc">Blanched asparagus, classic emulsified hollandaise</div></div><div>$38</div></div>
+        <div class="item"><div><strong>Caviar-Topped Deviled Eggs (3 pcs)</strong><div class="desc">Smoked paprika, chive oil, house-cured roe</div></div><div>$60</div></div>
+        <div class="item"><div><strong>Seared Foie Gras (Supplement)</strong><div class="desc">Add to any main course — caramelized apple garnish</div></div><div>$75</div></div>
+      </section>
+
+      <section class="card">
+        <h2>Desserts & Petit Fours</h2>
+        <div class="item"><div><strong>Gold Leaf Chocolate Soufflé</strong><div class="desc">Molten center, vanilla bean ice cream</div></div><div>$120</div></div>
+        <div class="item"><div><strong>Crème Brûlée — Tahitian Vanilla</strong><div class="desc">Caramelized sugar, silky custard</div></div><div>$95</div></div>
+        <div class="item"><div><strong>Cheese & Charcuterie — Selection</strong><div class="desc">Imported cheeses, house-made charcuterie, accoutrements</div></div><div>$110</div></div>
+        <div class="item"><div><strong>Petit Fours & Mignardises (per person)</strong><div class="desc">Assorted bite-sized confections</div></div><div>$28</div></div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Private dining, bespoke tasting menus and sommelier-paired flights available on request.</div>
+      <div style="margin-top:8px">Contact: reservations@majestic-spirits.example • Phone: +1 (555) 019-4732</div>
+    </footer>
+  </div>
+</body>
+</html>
